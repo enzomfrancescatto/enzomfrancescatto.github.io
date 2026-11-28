@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Central — painel pessoal de organização</title>
+<meta name="description" content="Central é um app pessoal de organização para Mac e iPhone: agenda, tarefas e hábitos.">
+<style>
+  :root { --fundo:#F6F1E9; --cartao:#FFFCF7; --texto:#2E2A25; --sec:#7A7065; --borda:#E6DDD0; --acento:#B5654A; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fundo:#1E1B18; --cartao:#2A2622; --texto:#EFE8DE; --sec:#A89D90; --borda:#3A352F; --acento:#D98A6C; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--fundo); color:var(--texto); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 20px; }
+  h1, h2 { font-family: "New York", Georgia, "Times New Roman", serif; font-weight: 600; }
+  h1 { font-size: 2.4rem; margin: 0 0 4px; }
+  .sub { color: var(--sec); margin: 0 0 32px; }
+  .cartao { background: var(--cartao); border: 1px solid var(--borda); border-radius: 14px; padding: 20px 24px; margin-bottom: 16px; }
+  h2 { font-size: 1.2rem; margin: 0 0 8px; }
+  ul { margin: 0; padding-left: 20px; }
+  a { color: var(--acento); }
+  footer { color: var(--sec); font-size: .9rem; margin-top: 32px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Central</h1>
+  <p class="sub">Um painel pessoal de organização para Mac e iPhone.</p>
+
+  <div class="cartao">
+    <h2>O que é</h2>
+    <p>O Central é um aplicativo de uso pessoal, feito por e para uma única pessoa. Ele reúne num só lugar
+       a agenda, as tarefas e os hábitos do dia a dia, com sincronização entre o Mac e o iPhone.
+       Não é distribuído em lojas de aplicativos e não aceita cadastro de outras pessoas.</p>
+  </div>
+
+  <div class="cartao">
+    <h2>O que ele faz</h2>
+    <ul>
+      <li><strong>Agenda:</strong> mostra e edita os eventos do Google Agenda do próprio usuário (visões de mês, semana e lista).</li>
+      <li><strong>Tarefas:</strong> captura rápida em português, visão semanal e tarefas atrasadas.</li>
+      <li><strong>Hábitos:</strong> registro diário, sequências e lembretes.</li>
+    </ul>
+  </div>
+
+  <div class="cartao">
+    <h2>Acesso ao Google Agenda</h2>
+    <p>O Central pede acesso apenas aos eventos da agenda (<code>calendar.events</code>), para que o usuário
+       veja e edite os próprios compromissos dentro do app. Detalhes na
+       <a href="privacidade.html">política de privacidade</a>.</p>
+  </div>
+
+  <footer>
+    <a href="privacidade.html">Política de privacidade</a>
+  </footer>
+</main>
+</body>
+</html>
